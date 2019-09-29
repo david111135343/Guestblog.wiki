@@ -1,0 +1,6 @@
+At present gambling is legal in several corners of the world. It is lately declared lawful in some of the Asian countries. As a result new resorts that are open to all are built at these places. For instance the city of Cambodia has come up with the Ho Wah Genting Poipet Casino Resort that bills itself as the Las Vegas of the East. The casino offes all the delightful games such as B6 Baccarat, Mini Baccarat, Blackjack, Casino War etc. In the Indian subcontinent there are six casinos in goa out of which 5 are slots-only establishments. The one full serving casino of this place is an off-shore casino on atwinn engine catamaran, Casino Goa. It is a lifetime experience to [trusted online casino Malaysia](https://www.daybet365.com/home/Default.aspx) and play at this floating casino that offers a bar, a swimming pool and a great restaurant featuring a multi-cultural cuisine.
+
+One such similar yet unique experience is at the casinos of hongkong. The reason being the construction of Hong Kong casinos on ships, either in port or as casino cruises. However it seems that water and casinos share a good liaison for the only casino in Laos, the Dan Sa Vanh is located along the Nam Ngum Lake. Besides gambling the other activities at the casino include boating and golf.
+
+
+
